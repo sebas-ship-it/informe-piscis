@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>El Informe Secreto de Piscis — Las 7 Verdades Ocultas</title>
+
+  <!-- SEO + Social -->
+  <meta name="description" content="Las 7 verdades ocultas sobre Piscis que el sistema no quiere que descubras. Descarga el informe secreto y despierta tu poder.">
+  <meta property="og:title" content="El Informe Secreto de Piscis — Las 7 Verdades Ocultas">
+  <meta property="og:description" content="Descarga el informe secreto y despierta tu poder como Piscis.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="">
+  <meta name="theme-color" content="#0a0e27">
+  <link rel="preconnect" href="https://diariodesignos.activehosted.com" crossorigin>
+
+  <style>
+    :root {
+      --bg-1:#0a0e27;
+      --bg-2:#1a1f3a;
+      --bg-3:#2d3561;
+      --sky:#87ceeb;
+      --sky-soft:#b0c4de;
+      --accent:#ff6b35;
+      --accent-2:#ff8e53;
+      --ring: rgba(135, 206, 235, 0.3);
+      --glass: rgba(255,255,255,0.05);
+      --glass-2: rgba(0,0,0,0.4);
+      --white: #ffffff;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Georgia, 'Times New Roman', serif;
+      line-height: 1.6;
+      color: var(--white);
+      background: linear-gradient(135deg, var(--bg-1) 0%, var(--bg-2) 50%, var(--bg-3) 100%);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    /* Motion safety */
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; scroll-behavior: auto; }
+    }
+
+    .cosmic-overlay {
+      position: fixed; inset: 0; pointer-events: none; z-index: 1;
+      background:
+        radial-gradient(circle at 20% 30%, rgba(135, 206, 235, 0.12) 0%, transparent 50%),
+        radial-gradient(circle at 80% 70%, rgba(255, 107, 53, 0.10) 0%, transparent 50%),
+        radial-gradient(circle at 50% 10%, rgba(255, 255, 255, 0.07) 0%, transparent 40%);
+      animation: cosmicFlow 10s ease-in-out infinite alternate;
+    }
+    @keyframes cosmicFlow { from { opacity:.8; transform: scale(1);} to { opacity:1; transform: scale(1.02);} }
+
+    .container { max-width: 880px; margin: 0 auto; padding: 20px; position: relative; z-index: 2; }
+
+    header.header { text-align: center; margin-bottom: 40px; padding: 60px 0 40px; }
+    .urgency-badge {
+      background: linear-gradient(45deg, var(--accent), var(--accent-2));
+      color: var(--white);
+      padding: 8px 20px; border-radius: 25px;
+      font: bold 14px/1 Georgia, serif; display: inline-block; margin-bottom: 20px;
+      animation: pulse 2s infinite; text-transform: uppercase; letter-spacing: 1px;
+    }
+    @keyframes pulse { 50% { transform: scale(1.05);} }
+
+    h1.headline {
+      font-size: clamp(2.2rem, 4vw + 1rem, 3.2rem);
+      font-weight: 700; margin-bottom: 20px; color: var(--sky);
+      text-shadow: 2px 2px 4px rgba(0,0,0,.5); line-height: 1.1;
+    }
+    p.subheadline { font-size: 1.2rem; color: var(--sky-soft); margin-bottom: 30px; font-style: italic; }
+
+    .card {
+      background: var(--glass-2);
+      border: 1px solid var(--ring);
+      border-radius: 16px; padding: 24px;
+    }
+
+    .warning-box {
+      background: rgba(255, 107, 53, 0.10);
+      border: 2px solid var(--accent); border-radius: 15px;
+      padding: 25px; margin: 20px 0; text-align: center; position: relative; overflow: hidden;
+      isolation: isolate;
+    }
+    .warning-box::before {
+      content: ""; position: absolute; inset: -50%;
+      background: linear-gradient(45deg, transparent, rgba(255,255,255,0.05), transparent);
+      animation: shine 3s infinite; z-index: -1;
+    }
+    @keyframes shine { from { transform: translate(-100%, -100%) rotate(45deg);} to { transform: translate(100%, 100%) rotate(45deg);} }
+
+    .social-proof {
+      text-align: center; margin: 20px 0; padding: 30px;
+      background: var(--glass); border-radius: 15px; backdrop-filter: blur(10px);
+    }
+    .stats { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 16px; margin: 30px 0; }
+    .stat { text-align: center; }
+    .stat-number { font-size: 2.2rem; font-weight: 700; color: var(--sky); }
+    .stat-label { font-size: .85rem; color: var(--sky-soft); text-transform: uppercase; letter-spacing: 1px; }
+
+    .reveal-section { margin: 50px 0; padding: 40px; background: rgba(0,0,0,.30); border-radius: 20px; border: 1px solid var(--ring); }
+    .reveal-title { font-size: 2rem; color: var(--sky); margin-bottom: 20px; text-align: center; }
+    .reveal-list { list-style: none; margin: 20px 0; }
+    .reveal-list li { padding: 14px 0 14px 40px; border-bottom: 1px solid rgba(255,255,255,.10); font-size: 1.05rem; position: relative; }
+    .reveal-list li::before { content: "✦"; position: absolute; left: 0; color: var(--sky); font-size: 1.2rem; }
+
+    .cta-section {
+      text-align: center; margin: 60px 0; padding: 44px 28px;
+      background: linear-gradient(135deg, rgba(135,206,235,.12), rgba(255,107,53,.12));
+      border-radius: 24px; border: 2px solid var(--sky); position: relative;
+    }
+    .cta-button {
+      background: linear-gradient(45deg, var(--accent), var(--accent-2));
+      color: var(--white); padding: 18px 36px; border: 0; border-radius: 50px;
+      font: 700 1.05rem/1 Georgia, serif; cursor: pointer; text-transform: uppercase;
+      letter-spacing: 1.8px; margin: 16px 0; box-shadow: 0 10px 30px rgba(255, 107, 53, .4);
+      transition: transform .25s ease, box-shadow .25s ease, filter .25s ease;
+      text-decoration: none; display: inline-block;
+    }
+    .cta-button:hover { transform: translateY(-3px); box-shadow: 0 15px 40px rgba(255,107,53,.6); filter: brightness(1.05); }
+
+    .guarantee { background: rgba(0,0,0,.20); padding: 25px; border-radius: 15px; margin: 20px 0; text-align: center; border: 1px solid var(--ring); }
+    .scarcity { background: linear-gradient(45deg, rgba(255,0,0,.10), rgba(255,107,53,.10)); padding: 20px; border-radius: 10px; margin: 30px 0; text-align: center; border: 1px solid var(--accent); }
+    .countdown { font-size: 1.25rem; color: var(--accent); font-weight: 700; margin-top: 12px; }
+
+    .testimonials { margin: 50px 0; }
+    .testimonial { background: var(--glass); padding: 22px; border-radius: 14px; margin: 16px 0; border-left: 4px solid var(--sky); }
+    .testimonial-text { font-style: italic; margin-bottom: 12px; font-size: 1.05rem;}
+    .testimonial-author { color: var(--sky); font-weight: 700; }
+
+    footer.footer { text-align: center; margin: 60px 0 30px; padding: 30px; border-top: 1px solid rgba(255,255,255,.10); }
+    .pisces-symbol { font-size: 3rem; color: var(--sky); margin: 20px 0; animation: float 3s ease-in-out infinite; }
+    @keyframes float { 50% { transform: translateY(-10px);} }
+
+    /* Form overrides (ActiveCampaign embed) */
+    #form_3{ font-size:14px; line-height:1.6; font-family: Georgia, serif; margin:0; background:transparent !important; border:none !important; padding:0 !important; max-width:100% !important }
+    #form_3 *{ outline:0 }
+    #form_3 input[type="text"], #form_3 input[type="email"]{
+      padding:12px; height:auto; border:2px solid var(--ring); border-radius:8px; color:var(--white) !important;
+      background:rgba(0,0,0,.6) !important; font-size:14px; width:100%; margin-bottom:15px; font-family: Georgia, serif;
+    }
+    #form_3 input[type="text"]:focus, #form_3 input[type="email"]:focus{ border-color:var(--sky); box-shadow:0 0 10px rgba(135,206,235,.3) }
+    #form_3 input::placeholder{ color:var(--sky-soft) !important; opacity:.85 }
+    #form_3 .submit{
+      -webkit-appearance:none; cursor:pointer; font-family: Georgia, serif; font-size:16px; text-align:center;
+      background:linear-gradient(45deg, var(--accent), var(--accent-2)) !important; border:0 !important; border-radius:50px !important;
+      color:#fff !important; padding:15px 30px !important; width:100%; text-transform:uppercase; letter-spacing:2px; font-weight:bold;
+      box-shadow:0 10px 30px rgba(255,107,53,.4); transition:transform .25s ease, box-shadow .25s ease; margin-top:10px
+    }
+    #form_3 .submit:hover{ transform:translateY(-2px); box-shadow:0 15px 40px rgba(255,107,53,.6) }
+    #form_3 ._form-label{ color:var(--sky) !important; font-weight:700; margin-bottom:8px; display:block; font-size:14px }
+    #form_3 .field-required{ color:var(--accent) }
+    #form_3 ._form-branding{ display:none !important }
+    #form_3 ._form_element{ margin-bottom:20px }
+    #form_3 .error-inner{ background-color:rgba(255,107,53,.10); color:var(--accent); border-radius:8px; border:1px solid var(--accent); font-family:Georgia, serif }
+
+    @media (max-width: 768px) {
+      .container { padding: 16px; }
+      .stats { grid-template-columns: 1fr; }
+    }
+  
+    .promise {
+      font-size: clamp(1.3rem, 2vw + 1rem, 1.8rem);
+      font-weight: 600;
+      color: var(--sky);
+      line-height: 1.2;
+      margin-bottom: 25px;
+      text-align: center;
+    }
+    .fish-decor {
+      position: absolute;
+      top: 40px;
+      font-size: 2.5rem;
+      opacity: 0.15;
+      color: var(--sky);
+      filter: drop-shadow(0 0 8px rgba(135,206,235,0.5));
+      animation: floatFish 6s ease-in-out infinite;
+      z-index: 0;
+    }
+    .fish-left { left: 10%; transform: scaleX(-1); }
+    .fish-right { right: 10%; }
+    @keyframes floatFish {
+      0%,100% { transform: translateY(0) scale(1); }
+      50% { transform: translateY(-10px) scale(1.05); }
+    }
+
+  
+    header.header { position: relative; }
+    
+    
+    
+    
+     50%{ transform: translateY(-10px) } }
+
+  </style>
+</head>
+<body>
+  <div class="cosmic-overlay" aria-hidden="true"></div>
+
+  <main class="container" id="top">
+    <header class="header">
+      <div class="urgency-badge" aria-live="polite">DOCUMENTO FILTRADO</div>
+      <h1 class="headline">¡PISCIS!</h1>
+      <p class="subheadline">Este es el Informe Que El Sistema No Quiere Que Leas</p>
+      <p class="subheadline">Las 7 verdades sobre Piscis que fueron ocultadas para mantenerte desconectado de tu verdadero poder</p>
+    <section id="form-section" class="card" aria-label="Formulario de acceso al informe" style="max-width: 420px; margin: 40px auto;">
+        <h2 style="color: var(--sky); text-align: center; margin-bottom: 18px; font-size: 1.1rem; text-transform: uppercase; letter-spacing: 1px;">
+          Completa tus datos para recibir el Informe Secreto de Piscis
+        </h2>
+
+        <form method="POST" action="https://diariodesignos.activehosted.com/proc.php" id="form_3" class="_form _form_3 _inline-form _dark" novalidate data-styles-version="5">
+          <input type="hidden" name="u" value="3" />
+          <input type="hidden" name="f" value="3" />
+          <input type="hidden" name="s" />
+          <input type="hidden" name="c" value="0" />
+          <input type="hidden" name="m" value="0" />
+          <input type="hidden" name="act" value="sub" />
+          <input type="hidden" name="v" value="2" />
+          <input type="hidden" name="or" value="05bf6e204c0abb99d6001f22bd01bf6d" />
+
+          <div class="_form-content" aria-live="polite">
+            <div class="_form_element _x81717309 _full_width">
+              <label for="fullname" class="_form-label">Nombre completo</label>
+              <input type="text" id="fullname" name="fullname" placeholder="Escribe tu nombre" autocomplete="name" />
+            </div>
+
+            <div class="_form_element _x99324432 _full_width">
+              <label for="email" class="_form-label">Correo electrónico<span class="field-required" aria-hidden="true">*</span></label>
+              <input type="email" id="email" name="email" placeholder="Escribe tu correo electrónico" required autocomplete="email" />
+            </div>
+
+            <button id="_form_3_submit" class="submit" type="submit" aria-label="Recibir informe secreto">Recibir informe secreto</button>
+          </div>
+
+          <div class="_form-thank-you" style="display:none;"></div>
+          <noscript><p style="color:var(--sky-soft);text-align:center;margin-top:10px">Activa JavaScript para enviar el formulario.</p></noscript>
+        </form>
+        <div style="text-align:center; margin-top:30px;">
+          <img src="mockup.jpg" alt="Mockup Informe Secreto de Piscis" style="max-width:100%; height:auto; border-radius:12px; box-shadow:0 8px 24px rgba(0,0,0,.4)">
+        </div>
+
+      </section>
+
+      
+      <div class="fish-decor fish-left">🐟</div>
+  <div class="fish-decor fish-right">🐟</div>
+</header>
+
+    <section class="warning-box" aria-label="Advertencia">
+      <h3 style="color: var(--accent); margin-bottom: 10px; font-size: 1.2rem;">⚠️ Advertencia</h3>
+      <p style="font-size: 1.05rem;">
+        <strong>Este no es un horóscopo más.</strong><br>
+        Es información que ha sido deliberadamente suprimida de los horóscopos comerciales porque un Piscis que conoce estas verdades... se vuelve incontrolable.
+      </p>
+    </section>
+
+    <section class="social-proof" aria-label="Prueba social">
+      <h3 style="color: var(--sky); margin-bottom: 10px;">Más de 50,000 Piscianos Ya Despertaron</h3>
+      <div class="stats">
+        <div class="stat"><div class="stat-number">50,847</div><div class="stat-label">Piscianos despiertos</div></div>
+        <div class="stat"><div class="stat-number">7</div><div class="stat-label">Verdades reveladas</div></div>
+        <div class="stat"><div class="stat-number">96%</div><div class="stat-label">Reportan transformación</div></div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <h2 style="color: var(--sky); font-size: 2rem; margin-bottom: 10px;">¿Serás el siguiente en despertar?</h2>
+      <p style="font-size: 1.1rem; margin-bottom: 10px;">Tu alma te trajo hasta aquí por una razón.</p>
+      <p style="font-size: 1rem; margin-bottom: 18px; color: var(--sky-soft);">Únete a la comunidad de Piscianos que ya conocen estas verdades ocultas.</p>
+      <a href="#form-section" class="cta-button">Descargar el informe secreto</a>
+      <p style="font-size: .9rem; margin-top: 12px; color: var(--sky-soft);">* Acceso inmediato y gratuito. Sin spam.</p>
+    </section>
+
+    <section class="reveal-section">
+      <h2 class="reveal-title">¿Por qué te mantuvieron en la ignorancia?</h2>
+      <p style="font-size: 1.1rem; margin-bottom: 18px; text-align: center;">Porque el sistema <em>necesita</em> que los Piscis permanezcan dormidos...</p>
+
+      <div class="card" style="border-color: rgba(255, 107, 53, 0.5)">
+        <p><strong>Un Piscis despierto es una amenaza al orden establecido.</strong></p>
+        <br>
+        <p>Mientras otros signos pueden ser controlados con dinero, estatus o reconocimiento... Piscis solo puede ser controlado manteniendo su alma fragmentada.</p>
+        <br>
+        <p>Por eso te enseñaron que tu sensibilidad era “demasiado”…</p>
+        <p>Por eso te dijeron que tus emociones eran “exageradas”…</p>
+        <p>Por eso te convencieron de que tu intuición era “imaginación”…</p>
+      </div>
+
+      <h3 style="color: var(--sky); margin: 26px 0 16px; font-size: 1.25rem;">Este informe te revela:</h3>
+      <ul class="reveal-list">
+        <li><strong>Por qué te entrenaron para amar desapareciendo</strong> y cómo esto mantiene tu poder dormido</li>
+        <li><strong>El verdadero propósito de tu “excesiva” sensibilidad</strong> que el sistema intentó desactivar</li>
+        <li><strong>Por qué tu confusión no es torpeza</strong> sino una batalla entre tu alma y las expectativas del mundo</li>
+        <li><strong>La razón oculta por la que nunca encajaste</strong> y por qué eso es tu mayor fortaleza</li>
+        <li><strong>Cómo tu dolor es en realidad el portal a tu sabiduría</strong> más profunda</li>
+        <li><strong>El idioma secreto que el Universo usa para hablarte</strong> y que te enseñaron a olvidar</li>
+        <li><strong>El protocolo de activación</strong> para despertar cada una de estas verdades en tu vida</li>
+      </ul>
+    </section>
+
+    <section class="testimonials" aria-label="Testimonios">
+      <h3 style="color: var(--sky); text-align: center; margin-bottom: 20px; font-size: 1.4rem;">Lo que dicen quienes ya despertaron</h3>
+      <article class="testimonial">
+        <p class="testimonial-text">“Después de leer este informe entendí por qué siempre me sentí como un alien en este mundo. No estaba rota... estaba conectada a algo que los demás no podían ver.”</p>
+        <p class="testimonial-author">— María Elena, Piscis del 8 de marzo</p>
+      </article>
+      <article class="testimonial">
+        <p class="testimonial-text">“Por primera vez en mi vida pude poner límites sin sentir culpa. Mi sensibilidad ya no es mi debilidad... es mi superpoder.”</p>
+        <p class="testimonial-author">— Carlos, Piscis del 25 de febrero</p>
+      </article>
+      <article class="testimonial">
+        <p class="testimonial-text">“Lloré leyendo la verdad #5. Finalmente entendí que mi dolor no era una maldición, sino el camino hacia mi propósito.”</p>
+        <p class="testimonial-author">— Andrea, Piscis del 15 de marzo</p>
+      </article>
+    </section>
+
+    <section class="scarcity" aria-label="Acceso limitado">
+      <h3 style="color: var(--accent); margin-bottom: 8px;">🚨 Acceso limitado</h3>
+      <p>Solo compartimos este informe con Piscianos que están verdaderamente listos para despertar.</p>
+      <div class="countdown" id="countdown" aria-live="polite">Tiempo restante: —</div>
+    </section>
+
+    <section class="cta-section">
+      <h2 style="color: var(--sky); font-size: 2.1rem; margin-bottom: 14px;">¿Estás listo para la verdad completa?</h2>
+      <p style="font-size: 1.15rem; margin-bottom: 10px;">Ya viste lo que el sistema no quiere que sepas...</p>
+      <p style="font-size: 1rem; margin-bottom: 20px; color: var(--sky-soft);">Ahora descubre las 7 verdades completas que transformarán tu realidad como Piscis.</p>
+      <a href="#form-section" class="cta-button">Acceder al informe completo</a>
+      <p style="font-size: .9rem; margin-top: 12px; color: var(--sky-soft);">* Descarga inmediata. Información que puede cambiar tu vida.</p>
+    </section>
+
+    <section class="guarantee" aria-label="Garantía">
+      <h4 style="color: var(--sky); margin-bottom: 10px;">💫 Garantía espiritual</h4>
+      <p>Si después de aplicar estas 7 verdades no sientes que tu vida como Piscis se ha transformado, simplemente ignora todo lo que leíste. Tu alma sabrá qué hacer.</p>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <p style="color: var(--sky); font-size: 1.1rem; margin-bottom: 8px;"><strong>Luciana Pereyra</strong></p>
+    <p style="color: var(--sky-soft);">Psicóloga, astróloga & creadora de El Diario de Piscis</p>
+    <p style="color: var(--sky-soft); font-size: .9rem; margin-top: 10px;">La comunidad de Piscianos más grande de Hispanoamérica</p>
+    
+  </footer>
+
+  <script>
+    // Scroll parallax effect for overlay (soft)
+    const overlay = document.querySelector('.cosmic-overlay');
+    window.addEventListener('scroll', () => { overlay.style.transform = `translateY(${(window.pageYOffset||0)*0.05}px)`; });
+
+    // Countdown with persistence (24h from first visit)
+    (function countdownPersistent() {
+      const KEY = 'piscis_deadline';
+      const el = document.getElementById('countdown');
+      const now = Date.now();
+      let deadline = localStorage.getItem(KEY);
+      if (!deadline) {
+        deadline = (now + 24*60*60*1000).toString();
+        localStorage.setItem(KEY, deadline);
+      }
+      deadline = parseInt(deadline, 10);
+      const tick = () => {
+        const t = Math.max(0, deadline - Date.now());
+        const h = Math.floor(t/3.6e6);
+        const m = Math.floor((t%3.6e6)/6e4);
+        const s = Math.floor((t%6e4)/1e3);
+        el.textContent = `Tiempo restante: ${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+        if (t === 0) { localStorage.removeItem(KEY); }
+      };
+      tick(); setInterval(tick, 1000);
+    })();
+
+    // ActiveCampaign helpers (kept compatible with original embed)
+    window.cfields = [];
+    window._show_thank_you = function(id, message, trackcmp_url, email) {
+      const form = document.getElementById('form' + id + '_');
+      const thank = form.querySelector('._form-thank-you');
+      form.querySelector('._form-content').style.display = 'none';
+      thank.innerHTML = '<div style="text-align:center;color:var(--sky);font-size:1.1rem;padding:20px;"><h3>¡Gracias!</h3><p>Revisa tu correo para acceder al informe secreto.</p></div>';
+      thank.style.display = 'block';
+    };
+    window._show_error = function(id, message) {
+      const form = document.getElementById('form' + id + '_');
+      const button = form.querySelector('button[type="submit"]');
+      const old = form.querySelector('._form_error'); if (old) old.remove();
+      const err = document.createElement('div'); err.innerHTML = message;
+      err.className = '_error-inner _form_error _no_arrow';
+      const wrap = document.createElement('div'); wrap.className = '_form-inner _show_be_error'; wrap.appendChild(err);
+      button.parentNode.insertBefore(wrap, button);
+      button.disabled = false; button.classList.remove('processing');
+    };
+    window._load_script = function(url, callback, isSubmit) {
+      const head = document.head; const script = document.createElement('script'); script.src = url;
+      if (callback) script.onload = callback;
+      script.onerror = function(){ if (isSubmit) { _show_error("3","Lo sentimos, ocurrió un error. Vuelve a intentarlo."); } };
+      head.appendChild(script);
+    };
+
+    // Lightweight validation + JSONP submit (same endpoint)
+    (function() {
+      const form = document.getElementById('form_3');
+      if (!form) return;
+
+      const emailRegex = /^[\+_a-z0-9-'&=]+(\.[\+_a-z0-9-']+)*@[a-z0-9-]+(\.[a-z0-9-]+)*(\.[a-z]{2,})$/i;
+      const validateField = (el) => {
+        el.className = el.className.replace(/ ?_has_error ?/g, '');
+        let ok = true;
+        if (el.required && !el.value.trim()) ok = false;
+        if (ok && el.name === 'email' && !emailRegex.test(el.value)) ok = false;
+        if (!ok) el.className += ' _has_error';
+        return ok;
+      };
+      const validateForm = () => {
+        const inputs = form.querySelectorAll('input[required], input[name="email"]');
+        return Array.from(inputs).every(validateField);
+      };
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (!validateForm()) return false;
+        const btn = form.querySelector('#_form_3_submit');
+        btn.disabled = true; btn.classList.add('processing'); btn.textContent = 'Enviando...';
+        const params = new URLSearchParams(new FormData(form)).toString();
+        _load_script('https://diariodesignos.activehosted.com/proc.php?' + params + '&jsonp=true', null, true);
+        return false;
+      });
+    })();
+  </script>
+</body>
+</html>
